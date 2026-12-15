@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/LOOP/LOOP.iml" filepath="$PROJECT_DIR$/LOOP/LOOP.iml" />
       <module fileurl="file://$PROJECT_DIR$/MyJavaTutorial.iml" filepath="$PROJECT_DIR$/MyJavaTutorial.iml" />
     </modules>
   </component>
