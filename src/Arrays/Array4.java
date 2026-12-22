@@ -1,4 +1,5 @@
-import java.util.Scanner;
+package Arrays;
+
 public class Array4 {
     public static void main(String[] args){
         int[] rollno = new int[3];

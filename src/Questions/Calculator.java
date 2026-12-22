@@ -1,3 +1,5 @@
+package Questions;
+
 import java.util.Scanner;
 
 public class Calculator {
@@ -13,7 +15,7 @@ public class Calculator {
             char op = sc.next().trim().charAt(0);
 
             if (op == 'x' || op == 'X') {
-                System.out.println("Calculator closed");
+                System.out.println("Questions.Calculator closed");
                 break;
             }
 

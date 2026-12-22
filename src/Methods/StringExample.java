@@ -11,4 +11,15 @@ public class StringExample {
         String greeting = "How are you?";
         return greeting;
     }
+
+    public static class Methods2 {
+        public static void printSum(int a, int b){
+            int sum = a + b;
+            System.out.println(sum);
+        }
+        public static void main(String[] args){
+            //METHODS
+            printSum(2,6);
+        }
+    }
 }

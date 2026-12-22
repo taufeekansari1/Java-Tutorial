@@ -1,3 +1,5 @@
+package Questions;
+
 import java.util.Scanner;
 public class NumberOccurence {
     public static void main(String[] args) {

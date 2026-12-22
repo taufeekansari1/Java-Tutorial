@@ -1,3 +1,5 @@
+package Loops;
+
 public class Conditions {
     public static void main(String[] args) {
         int salary = 25400;

@@ -1,3 +1,5 @@
+package SwitchContinueBreak;
+
 public class TryCatch {
     public static void main(String[] args){
         // TRY - CATCH in EXCEPTION HANDLING
