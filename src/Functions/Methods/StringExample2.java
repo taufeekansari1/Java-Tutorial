@@ -1,4 +1,4 @@
-package Methods;
+package Functions.Methods;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package Methods;
+package Functions.Methods;
 
 public class StringExample {
     public static void main() {
